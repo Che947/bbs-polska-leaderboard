@@ -1,18 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T13:07:07Z",
+  "generatedAt": "2026-12-26T21:54:50Z",
   "source": "https://lichess.org/@/Scarfire/tournaments/created",
   "teamId": "bbs-polska",
   "creator": "Scarfire",
   "summary": {
-    "tournamentCount": 109,
+    "tournamentCount": 110,
     "playerCount": 95,
-    "participationCount": 475,
-    "totalPoints": 1819,
+    "participationCount": 476,
+    "totalPoints": 1821,
     "firstBattleAt": 1619888400000,
-    "lastBattleAt": 1797098400000
+    "lastBattleAt": 1798308000000
   },
   "tournaments": [
+    {
+      "id": "YhwvmXZg",
+      "name": "150th Battle of the Baltic Sea Team Battle",
+      "startsAt": 1798308000000,
+      "finishesAt": 1798313400000,
+      "status": 30,
+      "nbPlayers": 28,
+      "bbsPlayerCount": 1,
+      "bbsPoints": 2,
+      "url": "https://lichess.org/tournament/YhwvmXZg"
+    },
     {
       "id": "I7TQgiAo",
       "name": "149th Battle of the Baltic Sea Team Battle",
@@ -1662,239 +1673,10 @@
       ]
     },
     {
-      "username": "Szachistka73",
-      "points": 115,
-      "battles": 20,
-      "average": 5.75,
-      "bestScore": 11,
-      "history": [
-        {
-          "tournamentId": "JhILg2uP",
-          "name": "18th Battle of the Baltic Sea Team Battle",
-          "startsAt": 1641060000000,
-          "finishesAt": 1641065400000,
-          "score": 7,
-          "rank": 63,
-          "teamRank": 1,
-          "rating": 1808,
-          "url": "https://lichess.org/tournament/JhILg2uP"
-        },
-        {
-          "tournamentId": "1KcNGnhd",
-          "name": "19th Battle of the Baltic Sea Team Battle",
-          "startsAt": 1642269600000,
-          "finishesAt": 1642275000000,
-          "score": 8,
-          "rank": 57,
-          "teamRank": 2,
-          "rating": 1725,
-          "url": "https://lichess.org/tournament/1KcNGnhd"
-        },
-        {
-          "tournamentId": "mEPXOmkC",
-          "name": "20th Battle of the Baltic Sea Team Battle",
-          "startsAt": 1643479200000,
-          "finishesAt": 1643484600000,
-          "score": 10,
-          "rank": 61,
-          "teamRank": 2,
-          "rating": 1840,
-          "url": "https://lichess.org/tournament/mEPXOmkC"
-        },
-        {
-          "tournamentId": "4KRWYvHe",
-          "name": "23rd Battle of the Baltic Sea Team Battle",
-          "startsAt": 1647108000000,
-          "finishesAt": 1647113400000,
-          "score": 9,
-          "rank": 38,
-          "teamRank": 2,
-          "rating": 1779,
-          "url": "https://lichess.org/tournament/4KRWYvHe"
-        },
-        {
-          "tournamentId": "qjqfAzMo",
-          "name": "24th Battle of the Baltic Sea Team Battle",
-          "startsAt": 1648317600000,
-          "finishesAt": 1648323000000,
-          "score": 4,
-          "rank": 38,
-          "teamRank": 1,
-          "rating": 1791,
-          "url": "https://lichess.org/tournament/qjqfAzMo"
-        },
-        {
-          "tournamentId": "zMalTgQZ",
-          "name": "26th Battle of the Baltic Sea Team Battle",
-          "startsAt": 1650733200000,
-          "finishesAt": 1650738600000,
-          "score": 11,
-          "rank": 22,
-          "teamRank": 2,
-          "rating": 1849,
-          "url": "https://lichess.org/tournament/zMalTgQZ"
-        },
-        {
-          "tournamentId": "eQzLfceC",
-          "name": "29th Battle of the Baltic Sea Team Battle",
-          "startsAt": 1654362000000,
-          "finishesAt": 1654367400000,
-          "score": 4,
-          "rank": 33,
-          "teamRank": 1,
-          "rating": 1784,
-          "url": "https://lichess.org/tournament/eQzLfceC"
-        },
-        {
-          "tournamentId": "OPw4b05h",
-          "name": "32nd Battle of the Baltic Sea Team Battle",
-          "startsAt": 1657990800000,
-          "finishesAt": 1657996200000,
-          "score": 0,
-          "rank": 41,
-          "teamRank": 2,
-          "rating": 1715,
-          "url": "https://lichess.org/tournament/OPw4b05h"
-        },
-        {
-          "tournamentId": "ACWvSANy",
-          "name": "40th Battle of the Baltic Sea Team Battle",
-          "startsAt": 1667671200000,
-          "finishesAt": 1667676600000,
-          "score": 10,
-          "rank": 29,
-          "teamRank": 1,
-          "rating": 1750,
-          "url": "https://lichess.org/tournament/ACWvSANy"
-        },
-        {
-          "tournamentId": "TUiwYeMc",
-          "name": "41st Battle of the Baltic Sea Team Battle",
-          "startsAt": 1668880800000,
-          "finishesAt": 1668886200000,
-          "score": 6,
-          "rank": 52,
-          "teamRank": 2,
-          "rating": 1684,
-          "url": "https://lichess.org/tournament/TUiwYeMc"
-        },
-        {
-          "tournamentId": "lFeWABDV",
-          "name": "42nd Battle of the Baltic Sea Team Battle",
-          "startsAt": 1670090400000,
-          "finishesAt": 1670095800000,
-          "score": 9,
-          "rank": 30,
-          "teamRank": 1,
-          "rating": 1699,
-          "url": "https://lichess.org/tournament/lFeWABDV"
-        },
-        {
-          "tournamentId": "h28FPzJs",
-          "name": "43rd Battle of the Baltic Sea Team Battle",
-          "startsAt": 1671300000000,
-          "finishesAt": 1671305400000,
-          "score": 1,
-          "rank": 58,
-          "teamRank": 2,
-          "rating": 1703,
-          "url": "https://lichess.org/tournament/h28FPzJs"
-        },
-        {
-          "tournamentId": "cOZLpqFQ",
-          "name": "46th Battle of the Baltic Sea Team Battle",
-          "startsAt": 1676138400000,
-          "finishesAt": 1676143800000,
-          "score": 6,
-          "rank": 31,
-          "teamRank": 2,
-          "rating": 1704,
-          "url": "https://lichess.org/tournament/cOZLpqFQ"
-        },
-        {
-          "tournamentId": "WghWjgfU",
-          "name": "49th Battle of the Baltic Sea Team Battle",
-          "startsAt": 1679767200000,
-          "finishesAt": 1679772600000,
-          "score": 4,
-          "rank": 34,
-          "teamRank": 2,
-          "rating": 1743,
-          "url": "https://lichess.org/tournament/WghWjgfU"
-        },
-        {
-          "tournamentId": "E5nD9VVf",
-          "name": "52nd Battle of the Baltic Sea Team Battle",
-          "startsAt": 1683392400000,
-          "finishesAt": 1683397800000,
-          "score": 3,
-          "rank": 34,
-          "teamRank": 1,
-          "rating": 1716,
-          "url": "https://lichess.org/tournament/E5nD9VVf"
-        },
-        {
-          "tournamentId": "5c4Z8bK5",
-          "name": "55th Battle of the Baltic Sea Team Battle",
-          "startsAt": 1687021200000,
-          "finishesAt": 1687026600000,
-          "score": 6,
-          "rank": 27,
-          "teamRank": 2,
-          "rating": 1697,
-          "url": "https://lichess.org/tournament/5c4Z8bK5"
-        },
-        {
-          "tournamentId": "H35u68ql",
-          "name": "59th Battle of the Baltic Sea Team Battle",
-          "startsAt": 1691859600000,
-          "finishesAt": 1691865000000,
-          "score": 2,
-          "rank": 39,
-          "teamRank": 4,
-          "rating": 1776,
-          "url": "https://lichess.org/tournament/H35u68ql"
-        },
-        {
-          "tournamentId": "aTZ6tPnq",
-          "name": "62nd Battle of the Baltic Sea Team Battle",
-          "startsAt": 1696093200000,
-          "finishesAt": 1696098600000,
-          "score": 3,
-          "rank": 20,
-          "teamRank": 3,
-          "rating": 1736,
-          "url": "https://lichess.org/tournament/aTZ6tPnq"
-        },
-        {
-          "tournamentId": "jLYQAA27",
-          "name": "65th Battle of the Baltic Sea Team Battle",
-          "startsAt": 1699120800000,
-          "finishesAt": 1699126200000,
-          "score": 10,
-          "rank": 15,
-          "teamRank": 1,
-          "rating": 1771,
-          "url": "https://lichess.org/tournament/jLYQAA27"
-        },
-        {
-          "tournamentId": "cq3rjZJi",
-          "name": "67th Battle of the Baltic Sea Team Battle",
-          "startsAt": 1701540000000,
-          "finishesAt": 1701545400000,
-          "score": 2,
-          "rank": 40,
-          "teamRank": 2,
-          "rating": 1689,
-          "url": "https://lichess.org/tournament/cq3rjZJi"
-        }
-      ]
-    },
-    {
       "username": "Che947",
-      "points": 114,
-      "battles": 48,
-      "average": 2.38,
+      "points": 116,
+      "battles": 49,
+      "average": 2.37,
       "bestScore": 18,
       "history": [
         {
@@ -2424,6 +2206,246 @@
           "teamRank": 1,
           "rating": 1879,
           "url": "https://lichess.org/tournament/I7TQgiAo"
+        },
+        {
+          "tournamentId": "YhwvmXZg",
+          "name": "150th Battle of the Baltic Sea Team Battle",
+          "startsAt": 1798308000000,
+          "finishesAt": 1798313400000,
+          "score": 2,
+          "rank": 23,
+          "teamRank": 1,
+          "rating": 1892,
+          "url": "https://lichess.org/tournament/YhwvmXZg"
+        }
+      ]
+    },
+    {
+      "username": "Szachistka73",
+      "points": 115,
+      "battles": 20,
+      "average": 5.75,
+      "bestScore": 11,
+      "history": [
+        {
+          "tournamentId": "JhILg2uP",
+          "name": "18th Battle of the Baltic Sea Team Battle",
+          "startsAt": 1641060000000,
+          "finishesAt": 1641065400000,
+          "score": 7,
+          "rank": 63,
+          "teamRank": 1,
+          "rating": 1808,
+          "url": "https://lichess.org/tournament/JhILg2uP"
+        },
+        {
+          "tournamentId": "1KcNGnhd",
+          "name": "19th Battle of the Baltic Sea Team Battle",
+          "startsAt": 1642269600000,
+          "finishesAt": 1642275000000,
+          "score": 8,
+          "rank": 57,
+          "teamRank": 2,
+          "rating": 1725,
+          "url": "https://lichess.org/tournament/1KcNGnhd"
+        },
+        {
+          "tournamentId": "mEPXOmkC",
+          "name": "20th Battle of the Baltic Sea Team Battle",
+          "startsAt": 1643479200000,
+          "finishesAt": 1643484600000,
+          "score": 10,
+          "rank": 61,
+          "teamRank": 2,
+          "rating": 1840,
+          "url": "https://lichess.org/tournament/mEPXOmkC"
+        },
+        {
+          "tournamentId": "4KRWYvHe",
+          "name": "23rd Battle of the Baltic Sea Team Battle",
+          "startsAt": 1647108000000,
+          "finishesAt": 1647113400000,
+          "score": 9,
+          "rank": 38,
+          "teamRank": 2,
+          "rating": 1779,
+          "url": "https://lichess.org/tournament/4KRWYvHe"
+        },
+        {
+          "tournamentId": "qjqfAzMo",
+          "name": "24th Battle of the Baltic Sea Team Battle",
+          "startsAt": 1648317600000,
+          "finishesAt": 1648323000000,
+          "score": 4,
+          "rank": 38,
+          "teamRank": 1,
+          "rating": 1791,
+          "url": "https://lichess.org/tournament/qjqfAzMo"
+        },
+        {
+          "tournamentId": "zMalTgQZ",
+          "name": "26th Battle of the Baltic Sea Team Battle",
+          "startsAt": 1650733200000,
+          "finishesAt": 1650738600000,
+          "score": 11,
+          "rank": 22,
+          "teamRank": 2,
+          "rating": 1849,
+          "url": "https://lichess.org/tournament/zMalTgQZ"
+        },
+        {
+          "tournamentId": "eQzLfceC",
+          "name": "29th Battle of the Baltic Sea Team Battle",
+          "startsAt": 1654362000000,
+          "finishesAt": 1654367400000,
+          "score": 4,
+          "rank": 33,
+          "teamRank": 1,
+          "rating": 1784,
+          "url": "https://lichess.org/tournament/eQzLfceC"
+        },
+        {
+          "tournamentId": "OPw4b05h",
+          "name": "32nd Battle of the Baltic Sea Team Battle",
+          "startsAt": 1657990800000,
+          "finishesAt": 1657996200000,
+          "score": 0,
+          "rank": 41,
+          "teamRank": 2,
+          "rating": 1715,
+          "url": "https://lichess.org/tournament/OPw4b05h"
+        },
+        {
+          "tournamentId": "ACWvSANy",
+          "name": "40th Battle of the Baltic Sea Team Battle",
+          "startsAt": 1667671200000,
+          "finishesAt": 1667676600000,
+          "score": 10,
+          "rank": 29,
+          "teamRank": 1,
+          "rating": 1750,
+          "url": "https://lichess.org/tournament/ACWvSANy"
+        },
+        {
+          "tournamentId": "TUiwYeMc",
+          "name": "41st Battle of the Baltic Sea Team Battle",
+          "startsAt": 1668880800000,
+          "finishesAt": 1668886200000,
+          "score": 6,
+          "rank": 52,
+          "teamRank": 2,
+          "rating": 1684,
+          "url": "https://lichess.org/tournament/TUiwYeMc"
+        },
+        {
+          "tournamentId": "lFeWABDV",
+          "name": "42nd Battle of the Baltic Sea Team Battle",
+          "startsAt": 1670090400000,
+          "finishesAt": 1670095800000,
+          "score": 9,
+          "rank": 30,
+          "teamRank": 1,
+          "rating": 1699,
+          "url": "https://lichess.org/tournament/lFeWABDV"
+        },
+        {
+          "tournamentId": "h28FPzJs",
+          "name": "43rd Battle of the Baltic Sea Team Battle",
+          "startsAt": 1671300000000,
+          "finishesAt": 1671305400000,
+          "score": 1,
+          "rank": 58,
+          "teamRank": 2,
+          "rating": 1703,
+          "url": "https://lichess.org/tournament/h28FPzJs"
+        },
+        {
+          "tournamentId": "cOZLpqFQ",
+          "name": "46th Battle of the Baltic Sea Team Battle",
+          "startsAt": 1676138400000,
+          "finishesAt": 1676143800000,
+          "score": 6,
+          "rank": 31,
+          "teamRank": 2,
+          "rating": 1704,
+          "url": "https://lichess.org/tournament/cOZLpqFQ"
+        },
+        {
+          "tournamentId": "WghWjgfU",
+          "name": "49th Battle of the Baltic Sea Team Battle",
+          "startsAt": 1679767200000,
+          "finishesAt": 1679772600000,
+          "score": 4,
+          "rank": 34,
+          "teamRank": 2,
+          "rating": 1743,
+          "url": "https://lichess.org/tournament/WghWjgfU"
+        },
+        {
+          "tournamentId": "E5nD9VVf",
+          "name": "52nd Battle of the Baltic Sea Team Battle",
+          "startsAt": 1683392400000,
+          "finishesAt": 1683397800000,
+          "score": 3,
+          "rank": 34,
+          "teamRank": 1,
+          "rating": 1716,
+          "url": "https://lichess.org/tournament/E5nD9VVf"
+        },
+        {
+          "tournamentId": "5c4Z8bK5",
+          "name": "55th Battle of the Baltic Sea Team Battle",
+          "startsAt": 1687021200000,
+          "finishesAt": 1687026600000,
+          "score": 6,
+          "rank": 27,
+          "teamRank": 2,
+          "rating": 1697,
+          "url": "https://lichess.org/tournament/5c4Z8bK5"
+        },
+        {
+          "tournamentId": "H35u68ql",
+          "name": "59th Battle of the Baltic Sea Team Battle",
+          "startsAt": 1691859600000,
+          "finishesAt": 1691865000000,
+          "score": 2,
+          "rank": 39,
+          "teamRank": 4,
+          "rating": 1776,
+          "url": "https://lichess.org/tournament/H35u68ql"
+        },
+        {
+          "tournamentId": "aTZ6tPnq",
+          "name": "62nd Battle of the Baltic Sea Team Battle",
+          "startsAt": 1696093200000,
+          "finishesAt": 1696098600000,
+          "score": 3,
+          "rank": 20,
+          "teamRank": 3,
+          "rating": 1736,
+          "url": "https://lichess.org/tournament/aTZ6tPnq"
+        },
+        {
+          "tournamentId": "jLYQAA27",
+          "name": "65th Battle of the Baltic Sea Team Battle",
+          "startsAt": 1699120800000,
+          "finishesAt": 1699126200000,
+          "score": 10,
+          "rank": 15,
+          "teamRank": 1,
+          "rating": 1771,
+          "url": "https://lichess.org/tournament/jLYQAA27"
+        },
+        {
+          "tournamentId": "cq3rjZJi",
+          "name": "67th Battle of the Baltic Sea Team Battle",
+          "startsAt": 1701540000000,
+          "finishesAt": 1701545400000,
+          "score": 2,
+          "rank": 40,
+          "teamRank": 2,
+          "rating": 1689,
+          "url": "https://lichess.org/tournament/cq3rjZJi"
         }
       ]
     },
